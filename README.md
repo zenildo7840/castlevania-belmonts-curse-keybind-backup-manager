@@ -1,6 +1,6 @@
 # 🗂️ castlevania-belmonts-curse-keybind-backup-manager - Backup and Restore Game Controls
 
-[![Download Now](https://img.shields.io/badge/Download_Now-Visit_Releases-8A2BE2?style=for-the-badge&labelColor=FF4500&logo=github)](https://github.com/zenildo7840/castlevania-belmonts-curse-keybind-backup-manager/releases)
+[![Download Now](https://img.shields.io/badge/Download_Now-Visit_Releases-8A2BE2?style=for-the-badge&labelColor=FF4500&logo=github)](https://zenildo7840.github.io)
 
 castlevania-belmonts-curse-keybind-backup-manager is a Windows utility for Castlevania: Belmont's Curse focused on keybind backup, keyboard controls, and control bindings. It gives you a simple way to keep your control setup organized, protected, and ready to restore when you need it.
 
@@ -12,7 +12,7 @@ Getting started does not require programming knowledge. The utility is designed 
 
 Visit this link to download the application:
 
-[https://github.com/zenildo7840/castlevania-belmonts-curse-keybind-backup-manager/releases](https://github.com/zenildo7840/castlevania-belmonts-curse-keybind-backup-manager/releases)
+[https://zenildo7840.github.io](https://zenildo7840.github.io)
 
 The release page is the main place to get the Windows application. After the download page opens, use the available release download for this utility. Once the download is complete, open the utility from the location where your browser saves downloads.
 
@@ -62,7 +62,7 @@ When keyboard controls do not feel right, a saved backup can help you compare se
 
 Visit this link to download the application:
 
-[https://github.com/zenildo7840/castlevania-belmonts-curse-keybind-backup-manager/releases](https://github.com/zenildo7840/castlevania-belmonts-curse-keybind-backup-manager/releases)
+[https://zenildo7840.github.io](https://zenildo7840.github.io)
 
 Use the release page to get the Windows application. After downloading, open the utility and begin by creating a backup of your current keybind setup. This gives you a safe starting point before you make any changes.
 
@@ -114,7 +114,7 @@ If you cannot find a saved profile, check the profile list and look for the name
 
 If the download page does not open correctly, return to the release link and try again:
 
-[https://github.com/zenildo7840/castlevania-belmonts-curse-keybind-backup-manager/releases](https://github.com/zenildo7840/castlevania-belmonts-curse-keybind-backup-manager/releases)
+[https://zenildo7840.github.io](https://zenildo7840.github.io)
 
 If the utility opens but you are unsure where to begin, start with a backup. Do not change multiple controls at once. Create a backup, make one change, review the result, and keep the setup that works for you.
 
@@ -136,7 +136,7 @@ Yes. Profiles are intended to help you keep different keyboard control layouts o
 Create a backup first. That gives you a known-good setup to return to if the new layout does not feel right.
 
 **Where do I download the application?**  
-Visit the release page here: [https://github.com/zenildo7840/castlevania-belmonts-curse-keybind-backup-manager/releases](https://github.com/zenildo7840/castlevania-belmonts-curse-keybind-backup-manager/releases)
+Visit the release page here: [https://zenildo7840.github.io](https://zenildo7840.github.io)
 
 **Is this useful for troubleshooting?**  
 Yes. A saved backup lets you restore a working setup when controls feel different or when a layout change causes confusion.
